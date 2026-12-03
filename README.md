@@ -58,11 +58,3 @@ Medición reproducible de CPU (desde la carpeta del proyecto):
 $env:PYTHONPATH = "src"
 python tools/benchmark.py
 ```
-
-## Límites técnicos
-
-El simulador conserva las condiciones y ajustes numéricos consignados en Tarea 2. El diccionario conserva los valores consignados en Tarea 3.
-
-## Roles
-
-Asignar solo con confirmación del grupo: Líder de integración, Auditor PEP 8, Redactor técnico y Revisor de calidad. Registrar los nombres acordados en el documento final y mantener la evidencia de commits correspondiente.
