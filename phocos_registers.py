@@ -11,20 +11,15 @@ MPPT_REGISTERS: dict[str, dict[str, Any]] = {
     "0x10": {
         "hardware_source": "PV_ARRAY",
         "max_safe_value": 85.0,
-        "system_flag": True,
-    },
+        "system_flag": True,},
     "0x11": {
         "hardware_source": "BATTERY",
         "max_safe_value": 20.0,
-        "system_flag": True,
-    },
+        "system_flag": True,},
     "0x15": {
         "hardware_source": "LOAD_RELAY",
         "max_safe_value": 1,
-        "system_flag": False,
-    },
-}
-
+        "system_flag": False,},}
 
 def query_register(query: str) -> tuple[str, dict[str, Any]] | None:
     """Busca por dirección o etiqueta, sin modificar los datos."""
@@ -50,8 +45,7 @@ def render_register(query: str) -> str:
         addresses = ", ".join(MPPT_REGISTERS)
         return (
             f"Error: el registro solicitado no existe.\n"
-            f"Registros disponibles: {addresses}."
-        )
+            f"Registros disponibles: {addresses}.")
 
     address, data = result
     flag = data.get("system_flag")
@@ -74,10 +68,7 @@ def render_register(query: str) -> str:
             f"{data.get('max_safe_value', 'No disponible')}",
             f"Bandera del sistema   : {flag}",
             f"Estado interpretado   : {state}",
-            "========================================",
-        ]
-    )
-
+            "========================================",])
 
 def main() -> None:
     """Permite hasta diez consultas no vacías; SALIR termina de inmediato."""
