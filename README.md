@@ -1,16 +1,11 @@
 # RAC 3 - Integración de Tareas 2 y 3
 
-Proyecto del curso **Lenguajes Interpretados (202037696)**. Integra la simulación lógica del banco de baterías de 24 V y el diccionario de consulta de registros Phocos CIS-MPPT, a partir de los PDF Tarea 2 y Tarea 3.
+Proyecto del curso **Lenguajes Interpretados (202037696)**. Integra la simulación lógica del banco de baterías de 24 V y el diccionario de consulta de registros Phocos CIS-MPPT
 
 ## Integrantes y trazabilidad
 
 - Integrante con fuente individual disponible: Jorge Alexander Hernández Rojas.
-- Integrantes adicionales: **[COMPLETAR con nombres confirmados por el grupo]**.
-- Repositorio: **[PEGAR URL real del repositorio público `202037696_Grupo46`]**.
-- Contributors de GitHub: **[INSERTAR captura real de Insights > Contributors]**.
-- Auditoría intergrupal: **[COMPLETAR con grupo, repositorio y réplica real de máximo 5 renglones]**.
-
-No se han creado commits en GitHub ni se ha realizado auditoría intergrupal desde este paquete. La captura de Contributors debe mostrar actividad real de las personas integrantes; asignar roles en el informe no sustituye esa evidencia.
+- Integrantes adicionales: **[Ceferino Payan Salazar; Esteban Alejandro Imbachi Castellanos]**.
 
 ## Estructura
 
@@ -66,7 +61,7 @@ python tools/benchmark.py
 
 ## Límites técnicos
 
-El simulador conserva las condiciones y ajustes numéricos consignados en Tarea 2. El diccionario conserva los valores consignados en Tarea 3. No se verificó su exactitud frente a un datasheet del fabricante ni se conectó a hardware. Este proyecto es educativo y no debe usarse para controlar equipos reales.
+El simulador conserva las condiciones y ajustes numéricos consignados en Tarea 2. El diccionario conserva los valores consignados en Tarea 3.
 
 ## Roles
 
