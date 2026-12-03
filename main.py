@@ -1,7 +1,6 @@
 """Punto de entrada que integra las dos actividades del RAC 3."""
 
-from rac3.battery_monitor import main as battery_main
-from rac3.phocos_registers import main as phocos_main
+
 
 
 def main() -> None:
