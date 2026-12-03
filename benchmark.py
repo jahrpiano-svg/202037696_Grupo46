@@ -21,12 +21,8 @@ def main() -> None:
                 "start_process_time_ns": start_ns,
                 "end_process_time_ns": end_ns,
                 "elapsed_cpu_ns": elapsed_ns,
-                "mean_cpu_ns_per_call": elapsed_ns / iterations,
-            },
-            indent=2,
-        )
-    )
-
+                "mean_cpu_ns_per_call": elapsed_ns / iterations,},
+            indent=2,))
 
 if __name__ == "__main__":
     main()
