@@ -1,7 +1,4 @@
 """Simulación lógica del monitoreo de un banco de baterías de 24 V.
-
-Los umbrales y las acciones corresponden al código de Tarea 2. Esta
-simulación no controla ni valida un banco físico.
 """
 
 from dataclasses import dataclass
@@ -19,8 +16,7 @@ class BatteryResult:
 
 
 def monitor_battery(
-    initial_voltage: float = 24.0, max_cycles: int = 20
-) -> BatteryResult:
+    initial_voltage: float = 24.0, max_cycles: int = 20) -> BatteryResult:
     """Simula las reglas de protección y devuelve el resultado de cada ciclo.
 
     Reglas heredadas: >30 V detiene por sobretensión; <21 V eleva 1 V;
@@ -53,9 +49,7 @@ def monitor_battery(
         final_voltage=voltage,
         cycles=len(events),
         events=tuple(events),
-        stopped_by_overvoltage=stopped_by_overvoltage,
-    )
-
+        stopped_by_overvoltage=stopped_by_overvoltage,)
 
 def main() -> None:
     """Muestra una corrida de ejemplo en la terminal."""
