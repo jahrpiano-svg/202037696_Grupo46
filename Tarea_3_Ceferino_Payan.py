@@ -19,7 +19,7 @@ modbus_tuf = {
     }
 }
 
-def Consultar():
+def Estado_Flujo():
 
     print(" Medidor de Flujo Ultrasónico para Hidrocarburos (TUF-2000M)")
 
@@ -72,4 +72,4 @@ def Consultar():
         )
 
 if __name__ == "__main__":
-    Consultar()
+    Estado_Flujo()
