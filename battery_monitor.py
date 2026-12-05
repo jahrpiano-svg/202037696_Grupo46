@@ -51,7 +51,7 @@ def monitor_battery(
         events=tuple(events),
         stopped_by_overvoltage=stopped_by_overvoltage,)
 
-def main() -> None:
+def Monitoreo_Bateria() -> None:
     """Muestra una corrida de ejemplo en la terminal."""
     result = monitor_battery()
     for number, event in enumerate(result.events, start=1):
@@ -60,5 +60,5 @@ def main() -> None:
     print(f"Voltaje final: {result.final_voltage:.1f} V")
 
 
-if __name__ == "__main__":
-    main()
+if __name__ == "__Monitoreo_Bateria__":
+    Monitoreo_Bateria()

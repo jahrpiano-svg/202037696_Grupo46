@@ -79,7 +79,7 @@ def render_register(query: str) -> str:
     )
 
 
-def main() -> None:
+def Phocos() -> None:
     """Permite hasta diez consultas no vacías; SALIR termina de inmediato."""
     max_queries = 10
     count = 0
@@ -103,5 +103,5 @@ def main() -> None:
         print("Se alcanzó el límite máximo de consultas.")
 
 
-if __name__ == "__main__":
-    main()
+if __name__ == "__Phocos__":
+    Phocos()
