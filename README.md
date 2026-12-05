@@ -7,21 +7,17 @@ Proyecto del curso **Lenguajes Interpretados (202037696)**. Integra la simulaci�
 - Integrante con fuente individual disponible: Jorge Alexander Hernández Rojas.
 - Integrantes adicionales: **[Ceferino Payan Salazar; Esteban Alejandro Imbachi Castellanos]**.
 
-## Estructura
+## Estructura actual
 
 ```text
-src/
-  main.py
-  rac3/
-    battery_monitor.py
-    phocos_registers.py
-tests/
-  test_rac3.py
-tools/
-  benchmark.py
-docs/
-  articulo_metodologia.md
-  evidencias_pendientes.md
+main.py
+battery_monitor.py
+phocos_registers.py
+auditoria_pep8.py
+Tarea_2_Ceferino_Payan.py
+Tarea_3_Ceferino_Payan.py
+benchmark.py
+auditoria_pep8_comparativo.md
 ```
 
 ## Ejecución
@@ -29,7 +25,7 @@ docs/
 Requiere Python 3.10 o posterior. Desde esta carpeta:
 
 ```text
-python src/main.py
+python main.py
 ```
 
 Pruebas (Windows PowerShell):
@@ -45,16 +41,12 @@ Pruebas (Linux/macOS):
 PYTHONPATH=src python -m unittest discover -s tests -v
 ```
 
-Medición reproducible de CPU (desde la carpeta del proyecto):
-
-```powershell
-$env:PYTHONPATH = "src"
-python tools/benchmark.py
-```
+El comparativo de estilo PEP 8 para el informe está en
+`auditoria_pep8_comparativo.md`.
 
 Medición reproducible de CPU (desde la carpeta del proyecto):
 
 ```powershell
 $env:PYTHONPATH = "src"
-python tools/benchmark.py
+python benchmark.py
 ```

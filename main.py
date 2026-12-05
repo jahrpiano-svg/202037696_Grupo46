@@ -1,11 +1,9 @@
 """Punto de entrada que integra las dos actividades del RAC 3."""
-from auditoria_pep8 import Mpu, Presion_Gas
-from battery_monitor import Monitoreo_Bateria
-from phocos_registers import Phocos
-from Tarea_2_Ceferino_Payan import MonitoreoTQ
-from Tarea_3_Ceferino_Payan import Estado_Flujo
-
-
+from auditoria_pep8 import run_gas_pressure, run_mpu_menu
+from battery_monitor import monitor_battery_menu
+from phocos_registers import run_phocos_menu
+from Tarea_2_Ceferino_Payan import monitor_tank
+from Tarea_3_Ceferino_Payan import monitor_flow
 
 def main() -> None:
     """Presenta los módulos integrados en una sola aplicación de terminal."""
@@ -16,21 +14,21 @@ def main() -> None:
         print("3. Consultar estado de tanque")
         print("4. Consultar Registros sensor de flujo")
         print("5. Consultar Estado Presion de gas")
-        print("6. Consultar registros MPU")                       
+        print("6. Consultar registros MPU")
         print("0. Salir")
         option = input("Seleccione una opción: ").strip()
         if option == "1":
-            Monitoreo_Bateria()
+            monitor_battery_menu()
         elif option == "2":
-            Phocos()
+            run_phocos_menu()
         elif option == "3":
-            MonitoreoTQ()
+            monitor_tank()
         elif option == "4":
-            Estado_Flujo()
+            monitor_flow()
         elif option == "5":
-            Presion_Gas()
+            run_gas_pressure()
         elif option == "6":
-            Mpu()                                          
+            run_mpu_menu()
         elif option == "0":
             print("Aplicación finalizada.")
             return

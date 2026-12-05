@@ -1,36 +1,31 @@
 
 
-def MonitoreoTQ():
-    
-    monitoreo = True
-    nivel = 5
-    ciclo = 0
-    sp_ciclos = 100 #cantidad de repeticiones del bucle
+def monitor_tank() -> None:
+    """Simula el control de nivel durante un máximo de 100 ciclos."""
+    monitoring = True
+    level = 5
+    cycle = 0
+    max_cycles = 100
 
-    while monitoreo and ciclo < sp_ciclos:
+    while monitoring and cycle < max_cycles:
+        print(f"\n--- Ciclo {cycle + 1} | nivel actual: {level}% ---")
 
-        print(f"\n--- Ciclo {ciclo + 1}| nivel actual: {nivel}% ---")
-
-        if nivel == 0 or nivel == 100:
+        if level in (0, 100):
             print("ERROR: Falla de lectura del sensor")
-            monitoreo = False
-        
-        elif nivel > 85:
+            monitoring = False
+        elif level > 85:
             print("Control: Bomba apagada - Tanque lleno")
-            nivel -= 4
-        
-        elif nivel >= 15 and nivel <= 85:
+            level -= 4
+        elif 15 <= level <= 85:
             print("Control: Operación hidráulica normal")
-            nivel += 2
-
+            level += 2
         else:
             print("Control: Bomba encendida - Nivel bajo")
-            nivel += 5
+            level += 5
 
-        ciclo += 1
+        cycle += 1
 
-        if ciclo >= sp_ciclos:
-            print("\n --- Simulacion finalizada por limite de seguridad de ciclos ---")
-
-        elif not monitoreo:
-            print("\n --- Simulacion finalizada por falla de lectura del sensor ---")
+    if cycle >= max_cycles:
+        print("\nSimulación finalizada por límite de ciclos.")
+    elif not monitoring:
+        print("\nSimulación finalizada por falla del sensor.")

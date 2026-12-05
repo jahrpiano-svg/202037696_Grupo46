@@ -16,7 +16,9 @@ class BatteryResult:
 
 
 def monitor_battery(
-    initial_voltage: float = 24.0, max_cycles: int = 20) -> BatteryResult:
+    initial_voltage: float = 24.0,
+    max_cycles: int = 20,
+) -> BatteryResult:
     """Simula las reglas de protección y devuelve el resultado de cada ciclo.
 
     Reglas heredadas: >30 V detiene por sobretensión; <21 V eleva 1 V;
@@ -49,9 +51,11 @@ def monitor_battery(
         final_voltage=voltage,
         cycles=len(events),
         events=tuple(events),
-        stopped_by_overvoltage=stopped_by_overvoltage,)
+        stopped_by_overvoltage=stopped_by_overvoltage,
+    )
 
-def Monitoreo_Bateria() -> None:
+
+def monitor_battery_menu() -> None:
     """Muestra una corrida de ejemplo en la terminal."""
     result = monitor_battery()
     for number, event in enumerate(result.events, start=1):
@@ -60,5 +64,5 @@ def Monitoreo_Bateria() -> None:
     print(f"Voltaje final: {result.final_voltage:.1f} V")
 
 
-if __name__ == "__Monitoreo_Bateria__":
-    Monitoreo_Bateria()
+if __name__ == "__main__":
+    monitor_battery_menu()

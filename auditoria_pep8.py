@@ -62,12 +62,13 @@ def consultar_mpu_con_limite(max_intentos=10):
             print(f"  {campo}: {valor}")
 
 
-def Mpu():
+def run_mpu_menu():
     consultar_mpu_con_limite()
 
-def Presion_Gas():
+
+def run_gas_pressure():
     for lectura_num, presion, estado in simular_presion_gas():
-            print(f"Lectura {lectura_num}: {presion:.1f} bar | {estado}")
+        print(f"Lectura {lectura_num}: {presion:.1f} bar | {estado}")
 
 if __name__ == "__main__":
-    Mpu()
+    run_mpu_menu()
